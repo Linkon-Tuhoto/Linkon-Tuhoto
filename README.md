@@ -14,6 +14,13 @@
 
 </div>
 
+## 👨‍💻 About Me
+
+- 👋 Hi, I'm **Linkon Tuhoto**
+- 🌱 I code in **JavaScript, C, C++, Java and Python**
+- ⚛️ I build web apps with **React, Node.js, Express and MongoDB**
+- 🔥 I commit consistently and keep my streak alive
+
 <!--
 **Linkon-Tuhoto/Linkon-Tuhoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
