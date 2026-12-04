@@ -21,6 +21,21 @@
 - ⚛️ I build web apps with **React, Node.js, Express and MongoDB**
 - 🔥 I commit consistently and keep my streak alive
 
+  ## 🛠️ Tech Stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py&theme=dark" alt="Languages" />
+
+**Frameworks and Libraries**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" alt="Frameworks" />
+<img src="https://img.shields.io/badge/Mongoose-166534?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="Tools" />
+
 <!--
 **Linkon-Tuhoto/Linkon-Tuhoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
