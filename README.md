@@ -23,18 +23,28 @@
 
   ## 🛠️ Tech Stack
 
-**Languages**
+  <div align="center"> <img src="./assets/stack-map.svg" width="100%" alt="Tech stack mind map" /> </div>
 
-<img src="https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py&theme=dark" alt="Languages" />
+Languages
 
-**Frameworks and Libraries**
+<img src="https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py,php,mysql&theme=dark" alt="Languages" />
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" alt="Frameworks" />
-<img src="https://img.shields.io/badge/Mongoose-166534?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+Frontend
 
-**Tools**
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="Frontend" /> <img src="https://img.shields.io/badge/React_Router-166534?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Framer_Motion-166534?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GSAP-166534?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" /> <img src="https://img.shields.io/badge/Chart.js-166534?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" /> <img src="https://img.shields.io/badge/Recharts-166534?style=for-the-badge" alt="Recharts" /> <img src="https://img.shields.io/badge/Axios-166534?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="Tools" />
+Backend and Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend" /> <img src="https://img.shields.io/badge/Mongoose-166534?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+
+Tools and Design
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,ubuntu,postman,npm,figma,ai,ps&theme=dark" alt="Tools" /> <img src="https://img.shields.io/badge/XAMPP-166534?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" /> <img src="https://img.shields.io/badge/Canva-166534?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+
+Deployment
+
+<img src="https://skillicons.dev/icons?i=netlify,cloudflare&theme=dark" alt="Deployment" /> <img src="https://img.shields.io/badge/Render-166534?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+
 
 ## 📊 GitHub Stats
 
