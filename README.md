@@ -2,7 +2,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d" alt="Followers" /> <img src="https://img.shields.io/github/stars/Linkon-Tuhoto?style=for-the-badge&color=84cc16&labelColor=14532d" alt="Stars" /> <img src="https://img.shields.io/github/commit-activity/m/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d&label=commits%2Fmonth" alt="Commits per month" /> </div> <!-- ===================== SECTION 2: TERMINAL CARD ===================== --> <div align="center"> <img src="./assets/terminal-card.svg" width="100%" alt="Terminal style profile card" /> </div>
+<img src="https://img.shields.io/github/followers/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d" alt="Followers" /> <img src="https://img.shields.io/github/stars/Linkon-Tuhoto?style=for-the-badge&color=84cc16&labelColor=14532d" alt="Stars" /> <img src="https://img.shields.io/github/commit-activity/m/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d&label=commits%2Fmonth" alt="Commits per month" /> </div> <!-- ===================== SECTION 2: TERMINAL CARD ===================== --> <div align="center"> <img src="terminal-card.svg" width="100%" alt="Terminal style profile card" /> </div>
 
 </div>
 
