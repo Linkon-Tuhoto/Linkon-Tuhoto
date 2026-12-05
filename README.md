@@ -23,8 +23,7 @@
 
   ## 🛠️ Tech Stack
 
-  <div align="center"> <img src="stack-map.svg" width="100%" alt="Tech stack mind map" /> </div>
-
+ 
 Languages
 
 <img src="https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py,php,mysql&theme=dark" alt="Languages" />
@@ -44,6 +43,8 @@ Tools and Design
 Deployment
 
 <img src="https://skillicons.dev/icons?i=netlify,cloudflare&theme=dark" alt="Deployment" /> <img src="https://img.shields.io/badge/Render-166534?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+
+<div align="center"> <img src="stack-map.svg" width="100%" alt="Tech stack mind map" /> </div>
 
 
 ## 📊 GitHub Stats
