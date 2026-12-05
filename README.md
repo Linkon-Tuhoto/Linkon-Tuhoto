@@ -23,7 +23,7 @@
 
   ## 🛠️ Tech Stack
 
-  <div align="center"> <img src="./assets/stack-map.svg" width="100%" alt="Tech stack mind map" /> </div>
+  <div align="center"> <img src="stack-map.svg" width="100%" alt="Tech stack mind map" /> </div>
 
 Languages
 
