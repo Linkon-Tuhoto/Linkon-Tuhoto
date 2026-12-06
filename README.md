@@ -2,14 +2,15 @@
 
 <br/><br/>
 
-## 👨‍💻 About Me
-
 <a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=14532d" alt="Portfolio" /></a> <a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://img.shields.io/github/followers/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d" alt="Followers" /> <img src="https://img.shields.io/github/stars/Linkon-Tuhoto?style=for-the-badge&color=84cc16&labelColor=14532d" alt="Stars" />
 
 </div>
+## 👨‍💻 About Me
+
+<div align="center"> <img src="./about-code.svg" width="100%" alt="About me written as a JavaScript object" /> </div>
 
 
-  ## 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
   <details open name="stack-view"> <summary><img src="https://img.shields.io/badge/Map_view-22c55e?style=for-the-badge&labelColor=14532d" alt="Map view" /></summary> <br/> <div align="center"> <img src="./stack-map.svg" width="100%" alt="Tech stack map. A spotlight in the centre cycles through every skill." /> </div> </details> <details name="stack-view"> <summary><img src="https://img.shields.io/badge/List_view-166534?style=for-the-badge&labelColor=14532d" alt="List view" /></summary> <br/>
 
@@ -33,7 +34,7 @@ Deployment
 
 <img src="https://skillicons.dev/icons?i=netlify,cloudflare&theme=dark" alt="Deployment" /> <img src="https://img.shields.io/badge/Render-166534?style=for-the-badge&logo=render&logoColor=white" alt="Render" /> </details>
 
-##🚀 Featured Projects
+## 🚀 Featured Projects
 <table> <tr> <td width="50%" valign="top">
 smart-money-tracker
 
