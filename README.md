@@ -8,6 +8,8 @@
 
 ## 👨‍💻 About Me
 
+<div align="center"> <img src="./about-code.svg" width="100%" alt="About me written as a JavaScript object" /> </div>
+
 - 👋 Hi, I'm **Linkon Tuhoto**
 - 🌱 I code in **JavaScript, C, C++, Java and Python**
 - ⚛️ I build web apps with **React, Node.js, Express and MongoDB**
