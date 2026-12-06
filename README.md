@@ -33,6 +33,51 @@ Deployment
 
 <img src="https://skillicons.dev/icons?i=netlify,cloudflare&theme=dark" alt="Deployment" /> <img src="https://img.shields.io/badge/Render-166534?style=for-the-badge&logo=render&logoColor=white" alt="Render" /> </details>
 
+##🚀 Featured Projects
+<table> <tr> <td width="50%" valign="top">
+smart-money-tracker
+
+Personal finance tracker for M-Pesa, cash and bank accounts. Tracks expenses and transfers, reconciles withdrawals, sets budgets and gives AI-powered insights.
+
+<img src="https://img.shields.io/github/stars/Linkon-Tuhoto/smart-money-tracker?style=flat-square&color=22c55e&labelColor=14532d" alt="Stars" />
+
+<img src="https://img.shields.io/badge/React-166534?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-166534?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Node.js-166534?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-166534?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/MongoDB-166534?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Mongoose-166534?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" />
+
+Live demo · Source
+
+</td> <td width="50%" valign="top">
+react-afrowave-music-visualizer
+
+Futuristic React music player with bass-reactive speaker animations, neon visuals and audio upload support.
+
+<img src="https://img.shields.io/github/stars/Linkon-Tuhoto/react-afrowave-music-visualizer?style=flat-square&color=22c55e&labelColor=14532d" alt="Stars" />
+
+<img src="https://img.shields.io/badge/React-166534?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Vite-166534?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+
+Live demo · Source
+
+</td> </tr> <tr> <td width="50%" valign="top">
+E-commerce-website
+
+Fashion and clothing website.
+
+<img src="https://img.shields.io/github/stars/Linkon-Tuhoto/E-commerce-website?style=flat-square&color=22c55e&labelColor=14532d" alt="Stars" /> <img src="https://img.shields.io/badge/JavaScript-166534?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+
+Live demo · Source
+
+</td> <td width="50%" valign="top">
+Point-Of-Sale-System
+
+Point-of-sale system.
+
+<img src="https://img.shields.io/github/stars/Linkon-Tuhoto/Point-Of-Sale-System?style=flat-square&color=22c55e&labelColor=14532d" alt="Stars" />
+
+<img src="https://img.shields.io/badge/React-166534?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Vite-166534?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+
+Source
+
+</td> </tr> </table>
+
 
 🎮 Contribution Activity
 <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true&background=0D1117&ring=22C55E&fire=84CC16&currStreakNum=22C55E&currStreakLabel=22C55E&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" /> <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true&background=FFFFFF&ring=16A34A&fire=65A30D&currStreakNum=16A34A&currStreakLabel=16A34A&sideNums=24292F&sideLabels=57606A&dates=57606A" /> <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true" /> </picture>
