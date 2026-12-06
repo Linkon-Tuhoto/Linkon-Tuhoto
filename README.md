@@ -40,15 +40,13 @@ Deployment
 
 
 🎮 Contribution Activity
-<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Linkon-Tuhoto/Linkon-Tuhoto/output/pacman-contribution-graph-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Linkon-Tuhoto/Linkon-Tuhoto/output/pacman-contribution-graph.svg" /> <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Linkon-Tuhoto/Linkon-Tuhoto/output/pacman-contribution-graph.svg" /> </picture>
+<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true&background=0D1117&ring=22C55E&fire=84CC16&currStreakNum=22C55E&currStreakLabel=22C55E&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" /> <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true&background=FFFFFF&ring=16A34A&fire=65A30D&currStreakNum=16A34A&currStreakLabel=16A34A&sideNums=24292F&sideLabels=57606A&dates=57606A" /> <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true" /> </picture>
 
 <br/><br/>
 
-<picture> <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" /> <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" /> <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" /> </picture>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" /> <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" /> <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" /> </picture> </div>
 
-<br/><br/>
 
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true&background=0D1117&ring=22C55E&fire=84CC16&currStreakNum=22C55E&currStreakLabel=22C55E&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" /> <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true&background=FFFFFF&ring=16A34A&fire=65A30D&currStreakNum=16A34A&currStreakLabel=16A34A&sideNums=24292F&sideLabels=57606A&dates=57606A" /> <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Linkon-Tuhoto&hide_border=true" /> </picture> </div>
 
 <!--
 **Linkon-Tuhoto/Linkon-Tuhoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
