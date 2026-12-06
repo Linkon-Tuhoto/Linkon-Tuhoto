@@ -2,33 +2,28 @@
 
 <br/><br/>
 
+## 👨‍💻 About Me
+
 <a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=14532d" alt="Portfolio" /></a> <a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://img.shields.io/github/followers/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d" alt="Followers" /> <img src="https://img.shields.io/github/stars/Linkon-Tuhoto?style=for-the-badge&color=84cc16&labelColor=14532d" alt="Stars" />
 
 </div>
 
-## 👨‍💻 About Me
-
-<div align="center"> <img src="./about-code.svg" width="100%" alt="About me written as a JavaScript object" /> </div>
-
-- 👋 Hi, I'm **Linkon Tuhoto**
-- 🌱 I code in **JavaScript, C, C++, Java and Python**
-- ⚛️ I build web apps with **React, Node.js, Express and MongoDB**
-- 🔥 I commit consistently and keep my streak alive
 
   ## 🛠️ Tech Stack
 
- 
+  <details open name="stack-view"> <summary><img src="https://img.shields.io/badge/Map_view-22c55e?style=for-the-badge&labelColor=14532d" alt="Map view" /></summary> <br/> <div align="center"> <img src="./stack-map.svg" width="100%" alt="Tech stack map. A spotlight in the centre cycles through every skill." /> </div> </details> <details name="stack-view"> <summary><img src="https://img.shields.io/badge/List_view-166534?style=for-the-badge&labelColor=14532d" alt="List view" /></summary> <br/>
+
 Languages
 
 <img src="https://skillicons.dev/icons?i=js,html,css,c,cpp,java,py,php,mysql&theme=dark" alt="Languages" />
 
 Frontend
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="Frontend" /> <img src="https://img.shields.io/badge/React_Router-166534?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Framer_Motion-166534?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GSAP-166534?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" /> <img src="https://img.shields.io/badge/Chart.js-166534?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" /> <img src="https://img.shields.io/badge/Recharts-166534?style=for-the-badge" alt="Recharts" /> <img src="https://img.shields.io/badge/Axios-166534?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark" alt="Frontend" /> <img src="https://img.shields.io/badge/React_Router-166534?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" /> <img src="https://img.shields.io/badge/Framer_Motion-166534?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GSAP-166534?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP" /> <img src="https://img.shields.io/badge/Chart.js-166534?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" /> <img src="https://img.shields.io/badge/Recharts-14532d?style=for-the-badge" alt="Recharts" /> <img src="https://img.shields.io/badge/Axios-166534?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
 
 Backend and Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend" /> <img src="https://img.shields.io/badge/Mongoose-166534?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend and databases" /> <img src="https://img.shields.io/badge/Mongoose-166534?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" /> <img src="https://img.shields.io/badge/REST_APIs-14532d?style=for-the-badge" alt="REST APIs" /> <img src="https://img.shields.io/badge/Authentication-14532d?style=for-the-badge" alt="Authentication" /> <img src="https://img.shields.io/badge/CRUD-14532d?style=for-the-badge" alt="CRUD" />
 
 Tools and Design
 
@@ -36,9 +31,7 @@ Tools and Design
 
 Deployment
 
-<img src="https://skillicons.dev/icons?i=netlify,cloudflare&theme=dark" alt="Deployment" /> <img src="https://img.shields.io/badge/Render-166534?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-
-<div align="center"> <img src="stack-map.svg" width="100%" alt="Tech stack mind map" /> </div>
+<img src="https://skillicons.dev/icons?i=netlify,cloudflare&theme=dark" alt="Deployment" /> <img src="https://img.shields.io/badge/Render-166534?style=for-the-badge&logo=render&logoColor=white" alt="Render" /> </details>
 
 
 🎮 Contribution Activity
