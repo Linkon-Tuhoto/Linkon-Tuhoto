@@ -45,6 +45,11 @@ Deployment
 
 <picture> <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" /> <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" /> <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" /> </picture> </div>
 
+<h2>📫 Let's Connect</h2> <div align="center">
+
+<a href="[#]"><img src="https://img.shields.io/badge/LinkedIn-166534?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-22c55e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-84cc16?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</div>
+
 
 
 <!--
