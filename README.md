@@ -47,8 +47,16 @@ Deployment
 
 <h2>📫 Let's Connect</h2> <div align="center">
 
-<a href="[#]"><img src="https://img.shields.io/badge/LinkedIn-166534?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-22c55e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-84cc16?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</div>
+<a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-22c55e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=14532d" alt="Email" /></a> <a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-84cc16?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=14532d" alt="Portfolio" /></a>
+
+<br/><br/>
+
+<a href="[#]"><img src="https://img.shields.io/badge/DEV-14532d?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a> <a href="[#]"><img src="https://img.shields.io/badge/Substack-166534?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a> <a href="[#]"><img src="https://img.shields.io/badge/daily.dev-15803d?style=for-the-badge&logo=dailydotdev&logoColor=white" alt="daily.dev" /></a> <a href="[ADD YOUR X URL]"><img src="https://img.shields.io/badge/X-16a34a?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a> <a href="[#]"><img src="https://img.shields.io/badge/Bluesky-22c55e?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a> <a href="[#]"><img src="https://img.shields.io/badge/Reddit-4d7c0f?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a> <a href="https://luma.com/user/lincoln"><img src="https://img.shields.io/badge/Luma-65a30d?style=for-the-badge" alt="Luma" /></a> <a href="[#]"><img src="https://img.shields.io/badge/TikTok-84cc16?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:84cc16,50:22c55e,100:052e16&section=footer" alt="Footer wave" /> </div>
+
 
 
 
