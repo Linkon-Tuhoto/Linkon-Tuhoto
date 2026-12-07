@@ -38,7 +38,7 @@ Deployment
 
 <h2>🌱 Learning Journey</h2> <table> <tr> <th align="left">☁️ Cloud</th> <th align="left">🔧 DevOps</th> <th align="left">🤖 AI / ML</th> <th align="left">🗄️ Databases</th> </tr> <tr> <td valign="top"> <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="40" alt="AWS" /><br/> AWS · EC2 · networking · security · storage and databases · cloud architecture </td> <td valign="top"> <img src="https://skillicons.dev/icons?i=linux,bash,docker,githubactions,terraform,kubernetes&theme=dark" height="40" alt="DevOps tools" /><br/> Linux admin · Bash · Docker · GitHub Actions · CI/CD · Terraform · Kubernetes · DevSecOps </td> <td valign="top"> <img src="https://skillicons.dev/icons?i=py,numpy,pandas,sklearn,pytorch&theme=dark" height="40" alt="AI and ML tools" /><br/> Python · NumPy · Pandas · statistics · Scikit-learn · PyTorch · AI agents · automation </td> <td valign="top"> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40" alt="Databases" /><br/> SQL · relational design · implementation · optimization </td> </tr> </table>
 
-<h2>📈 Contribution Activity</h2> <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./streak/streak-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="./streak/streak-light.svg" /> <img alt="Contribution streak" src="./streak/streak-dark.svg" width="100%" /> </picture>
+<h2>📈 Contribution Activity</h2> <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./streak/streak-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="./streak/streak-light.svg" /> <img alt="Contribution streak" src="streak_card.py" width="100%" /> </picture>
 
 <br/><br/>
 
