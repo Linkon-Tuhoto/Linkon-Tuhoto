@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="Contribution streak: 9 day current streak, 22 day longest streak, 1044 total contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" role="img" aria-label="Contribution streak: 9 day current streak, 22 day longest streak, 1048 total contributions">
 <style>
 text{font-family:'Fira Code','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .fade{opacity:0;animation:fade .8s ease-out .2s forwards}
@@ -12,15 +12,15 @@ text{font-family:'Fira Code','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,
 <rect x=".5" y=".5" width="899" height="249" rx="16" fill="#0d1117" stroke="#1f2a24"/>
 <line x1="300" y1="28" x2="300" y2="210" stroke="#30363d"/>
 <line x1="600" y1="28" x2="600" y2="210" stroke="#30363d"/>
-<g class="fade"><text x="150" y="122" text-anchor="middle" font-size="64" font-weight="700" fill="#e6edf3">1,044</text><text x="150" y="164" text-anchor="middle" font-size="21" fill="#e6edf3">Total Contributions</text><text x="150" y="194" text-anchor="middle" font-size="16" fill="#8b949e">Jan 27 - Present</text></g>
+<g class="fade"><text x="150" y="122" text-anchor="middle" font-size="64" font-weight="700" fill="#e6edf3">1,048</text><text x="150" y="164" text-anchor="middle" font-size="21" fill="#e6edf3">Total Contributions</text><text x="150" y="194" text-anchor="middle" font-size="16" fill="#8b949e">Jan 27 - Present</text></g>
 <g class="fade">
 <circle cx="450" cy="100" r="58" fill="none" stroke="#30363d" stroke-width="7"/>
 <circle class="ring" cx="450" cy="100" r="58" fill="none" stroke="#22c55e" stroke-width="7" stroke-linecap="round" transform="rotate(-90 450 100)"/>
 <g class="flame" transform="translate(450 42) scale(1.4)"><path d="M0-10C4-5 8-1 8 3A8 8 0 0 1-8 3C-8 0-5-2-4-6-3-4-1-3 0-10Z" fill="#84cc16"/></g>
 <text x="450" y="120" text-anchor="middle" font-size="54" font-weight="700" fill="#22c55e">9</text>
 <text x="450" y="184" text-anchor="middle" font-size="21" font-weight="700" fill="#22c55e">Current Streak</text>
-<text x="450" y="210" text-anchor="middle" font-size="16" fill="#8b949e">Nov 29 - Present</text>
+<text x="450" y="210" text-anchor="middle" font-size="16" fill="#8b949e">Nov 29 - Dec 7</text>
 </g>
 <g class="fade"><text x="750" y="122" text-anchor="middle" font-size="64" font-weight="700" fill="#e6edf3">22</text><text x="750" y="164" text-anchor="middle" font-size="21" fill="#e6edf3">Longest Streak</text><text x="750" y="194" text-anchor="middle" font-size="16" fill="#8b949e">Mar 16 - Apr 6</text></g>
-<text x="450" y="238" text-anchor="middle" font-size="11" fill="#8b949e" opacity=".7">as of Dec 7</text>
+<text x="450" y="238" text-anchor="middle" font-size="11" fill="#8b949e" opacity=".7">as of Dec 8</text>
 </svg>
