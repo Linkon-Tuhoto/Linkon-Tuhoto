@@ -12,7 +12,7 @@
 
 ## 🛠️ Tech Stack
 
-  <details open name="stack-view"> <summary><img src="https://img.shields.io/badge/Map_view-22c55e?style=for-the-badge&labelColor=14532d" alt="Map view" /></summary> <br/> <div align="center"> <img src="./stack-map(2).svg" width="100%" alt="Tech stack map. A spotlight in the centre cycles through every skill." /> </div> </details> <details name="stack-view"> <summary><img src="https://img.shields.io/badge/List_view-166534?style=for-the-badge&labelColor=14532d" alt="List view" /></summary> <br/>
+  <details open name="stack-view"> <summary><img src="https://img.shields.io/badge/Map_view-22c55e?style=for-the-badge&labelColor=14532d" alt="Map view" /></summary> <br/> <div align="center"> <img src="./stack-map(3).svg" width="100%" alt="Tech stack map. A spotlight in the centre cycles through every skill." /> </div> </details> <details name="stack-view"> <summary><img src="https://img.shields.io/badge/List_view-166534?style=for-the-badge&labelColor=14532d" alt="List view" /></summary> <br/>
 
 Languages
 
