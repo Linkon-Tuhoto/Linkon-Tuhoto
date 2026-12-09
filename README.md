@@ -1,10 +1,16 @@
-<div align="center"> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:052e16,45:22c55e,100:84cc16&text=Linkon-Tuhoto&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn&section=header" alt="Linkon-Tuhoto banner" /> <a href="https://github.com/Linkon-Tuhoto"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=720&height=40&lines=Software+Developer;JavaScript+is+my+strongest+language;Full-stack+%7C+Cloud+%7C+DevOps+%7C+AI%2FML;Building+toward+software+and+cloud+engineering" alt="Typing intro" /> </a>
-
-<br/><br/>
-
-<a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=14532d" alt="Portfolio" /></a> <a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://img.shields.io/github/followers/Linkon-Tuhoto?style=for-the-badge&color=22c55e&labelColor=14532d" alt="Followers" /> <img src="https://img.shields.io/github/stars/Linkon-Tuhoto?style=for-the-badge&color=84cc16&labelColor=14532d" alt="Stars" />
-
+<div align="center">
+ 
+<img src="./hero.svg" width="100%" alt="Hi, I'm Linkon Tuhoto. Software developer: full-stack, cloud, DevOps and AI/ML." />
+ 
+<br/>
+ 
+<a href="https://linkontuhoto.netlify.app"><img src="https://img.shields.io/badge/Portfolio-a3e635?style=for-the-badge&logo=googlechrome&logoColor=1a2e05" alt="Portfolio" /></a>
+<a href="mailto:linkonngere@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=a3e635" alt="Email" /></a>
+<img src="https://img.shields.io/github/followers/Linkon-Tuhoto?style=for-the-badge&color=21262d&labelColor=21262d&logo=github&logoColor=a3e635" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Linkon-Tuhoto?style=for-the-badge&color=21262d&labelColor=21262d&logo=github&logoColor=a3e635" alt="Stars" />
+ 
 </div>
+
 <h2> 👨‍💻 About Me </h2>
 
 <div align="center"> <img src="./about-code.svg" width="100%" alt="About me written as a JavaScript object" /> </div>
